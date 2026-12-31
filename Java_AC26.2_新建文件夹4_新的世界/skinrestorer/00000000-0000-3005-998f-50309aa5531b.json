@@ -1,0 +1,10 @@
+{
+  "provider": "mojang",
+  "argument": "df_hd",
+  "value": {
+    "name": "textures",
+    "value": "ewogICJ0aW1lc3RhbXAiIDogMTc4MzY0NDg1MTI4MSwKICAicHJvZmlsZUlkIiA6ICJmMmYwZDBlYjI5ZGE0ZjI0OTcxMmU0ZjM2MWZlYjk1YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJkZl9IZCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xNzgyZTU0N2NhMzhmNzJjMTdiNTZhM2ViMTQzNjliMGIxYmRiNjFhZWE1ZmUzMmZlNDk5MTZiYmUyZGI3NzUwIgogICAgfQogIH0KfQ\u003d\u003d",
+    "signature": "AuD4Kt+ulIl9aItO/M5rO9E8fvTotSxfk6d1OoLwEUrKPj3fOXp0OAHM3AY9bCLg7IMh8FcGaexezTFCAj+yTW4T034ru6oI+6EbTh4hZfEOmBoMbKTn7okl3giR7UB3HsGkQizA/7AabTJiNrx75sxWltnkUJr/MSrNLlFcnz3opPcZmhncmC7cNPdioFFVCOtyBcky0TBDsJ8ysYt//SBFJ4hcX0cWag5J6DoCQCtLmmAhewT3/RpvqPCCdV5L778tsTgCBCMBT3pe23heP3nTWSYx9t5Zz5b2/HLwa9qvPssZ+9dGMoqVfrMXOrVFBxO6yghzT90uSqngntPiOUzM191EwKR+OBjHVCUYmVQo9kmYo9Mv53dXBF/DW3vFc4v8tRKMjWAv9XJg3+rQUu+22yMGrJzaO73LVBLhWmoMYcAeDsI+SZuamjH5pEpR4qCOwK9u3Bv/8myd0AWaxkjkCxxGHsHfY6G+fEQVKJla/021IbD7Ymgjufst61UTkkvaLrQVeOO+RE233OMti/NLzT5XgmGkjod7Ur/nSwkVsECpOSKNszOnN+a6A+gyjrB3QPbhrksiU3zlabxf01DjRiVtnmPCwAqwoUsswDqgWpQftg3fFfh+rQMB0xwsPd5MfC/mRiLPrbBbtnUpdxhdN93RhiVbuVjlgnWOhdI\u003d"
+  },
+  "version": 1
+}
